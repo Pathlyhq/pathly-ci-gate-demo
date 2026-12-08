@@ -2,7 +2,9 @@
 
 A pull request that breaks the user path turns the build red.
 
-1. Record a Flow on [pathlyhq.com/try-flow](https://pathlyhq.com/try-flow) and keep it.
+**Guides:** [Pathly with GitHub Actions](https://pathlyhq.com/en/developers/github-actions?utm_source=github&utm_medium=readme&utm_campaign=pathly-ci-gate-demo) · [Try a Flow on your own site, no account needed](https://pathlyhq.com/en/try-flow?utm_source=github&utm_medium=readme&utm_campaign=pathly-ci-gate-demo)
+
+1. Record a Flow on [pathlyhq.com/try-flow](https://pathlyhq.com/en/try-flow?utm_source=github&utm_medium=readme&utm_campaign=pathly-ci-gate-demo) and keep it.
 2. Create an API token in Pathly (Settings → Tech → Integrations) and add it as the repository secret `PATHLY_API_TOKEN`.
 3. Add the Flow id as the repository variable `PATHLY_FLOW_ID`.
 4. Push: the `Pathly gate` job runs the Flow and fails if it is not `ok`.
