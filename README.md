@@ -1,5 +1,9 @@
 # Pathly CI gate demo
 
+[![Checkout verified by Pathly](https://pathlyhq.com/api/v1/badge/pathlyhq.com.svg)](https://pathlyhq.com/en?src=badge&utm_source=github-readme&utm_medium=readme&utm_campaign=pathly-ci-gate-demo)
+
+**See also:** [AttackScout](https://attackscout.com/?utm_source=github-readme&utm_medium=readme&utm_campaign=pathly-ci-gate-demo), a free external security audit of any website.
+
 A pull request that breaks the user path turns the build red.
 
 **Guides:** [Pathly with GitHub Actions](https://pathlyhq.com/en/developers/github-actions?utm_source=github&utm_medium=readme&utm_campaign=pathly-ci-gate-demo) · [Try a Flow on your own site, no account needed](https://pathlyhq.com/en/try-flow?utm_source=github&utm_medium=readme&utm_campaign=pathly-ci-gate-demo)
